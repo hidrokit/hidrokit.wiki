@@ -21,6 +21,8 @@ Dalam proyek Hidrokit ini akan dipisah menjadi tiga proses utama yaitu
 - _data processing_ : bagian utama dalam pemrosesan data dan implentasi teori
 - _data visualization_ : bagian menampilkan informasi yang diperoleh (modul: `viewkit`)
 
+Untuk lebih detail, kunjungi [halaman wikinya](Roadmap)
+
 ## Bentuk kontribusi
 
 Saat ini bentuk kontribusi yang diharapkan adalah:
@@ -72,9 +74,8 @@ Filosofi dibentuknya proyek ini untuk membangun komunitas hidroinformatika di In
 
 Dan kami harap Anda merupakan salah satu orang yang ikut serta dalam pengembangan proyek dan komunitas ini.
 
-Anda bisa mengunjungi tanya jawab yang saya buat seputar proyek ini di [tanyajawab](Tanya-Jawab)
+Anda bisa mengunjungi tanya jawab yang saya buat seputar proyek ini di halaman wiki [Tanya Jawab](Tanya-Jawab)
 
 # Komunitas Hidrokit
 
-Ayo bergabung di [gitter.im](https://gitter.im/hidrokit/community)
 [![Gitter chat](https://badges.gitter.im/hidrokit/gitter.png)](https://gitter.im/hidrokit/gitter)
