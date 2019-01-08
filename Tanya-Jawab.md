@@ -1,5 +1,3 @@
-# Tanya Jawab
-
 ## Umum
 
 ### Ini proyeknya masih mentah dan bisa dibilang belum ada apa-apa, kenapa dipublikasikan kalau belum ada apa-apa?
