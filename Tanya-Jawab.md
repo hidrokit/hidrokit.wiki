@@ -2,8 +2,13 @@
 
 ### Ini proyeknya masih mentah dan bisa dibilang belum ada apa-apa, kenapa dipublikasikan kalau belum ada apa-apa?
 
-Proyek ini mengarah ke membentuk komunitas pengguna Python dan para praktisi sumberdaya air. Dan satu sama lain memiliki keahlian yang berbeda, bisa jago di python tapi tidak begitu paham tentang sda, dan sebaliknya. Proyek ini berusaha menggabungkan kedua disiplin tersebut untuk membentuk komunitas yang menggunakan python di bidang sumberdaya air.
-Analisis hidrologi itu bisa dibilang tema yang sangat luas, dan proyek hidrokit ini berupaya untuk menggabungkan beberapa potongan analisis menjadi satu tempat. 
+Proyek ini mengarah ke membentuk komunitas pengguna Python dan para praktisi sumberdaya air. Dan satu sama lain memiliki keahlian yang berbeda, bisa jago di python tapi tidak begitu paham tentang sda, dan sebaliknya. Proyek ini berusaha menggabungkan kedua disiplin tersebut untuk membentuk komunitas yang menggunakan python di bidang sumberdaya air. Proyek ini juga merupakan upaya dalam membentuk komunitas hidroninformatika di Indonesia.
+
+### Hidrologi itu sangat umum, kenapa tidak secara spesifik dalam proyek ini?
+
+Benar bahwa analisis hidrologi itu bisa dibilang tema yang sangat luas, dan proyek hidrokit ini berupaya untuk menggabungkan beberapa potongan analisis menjadi satu tempat sehingga memudahkan dalam penggunaannya. Hal tersebut memang terkesan mustahil untuk seorang pengembang, maka dari itu proyek ini bersifat _open source_ dan _driven by community_. 
+
+Dan dengan memberi topik yang sangat luas, para peminat tidak perlu takut bahwa suaranya diabaikan. Hanya dua tema dalam proyek ini yaitu python dan hidrologi. Topik hidrologi bisa dalam interaksi curah hujan-limpasan, aliran air tanah, banjir, dll. Topik python bisa dalam optimasi kode, pengembangan modular, version control, software development, dll. Topik luas disini tujuannya menerima segala ide terlebih dahulu, mengenali keahlian sesama kontributor. Anggap saja ini sebagai tempat temu-sapa untuk para pengembang dari sisi python ataupun hidrologi. 
 
 ### Fungsi yang ada di hidrokit sudah ada di _tools/software_ XYZ, kenapa repot mengembangkan yang baru?
 
@@ -27,11 +32,11 @@ Mahasiswa atau bukan, Anda memiliki kesempatan untuk menggunakan proyek ini seba
 
 ### Kenapa tidak menggunakan bahasa inggris dan dipublish secara umum?
 
-Jujur, saya belum siap mengkomunikasikannya untuk umum. Selain keterbatasan kemampuan bahasa saya, proyek ini untuk mengajak komunitas yang ada di Indonesia.
+Jujur, saya belum siap mengkomunikasikannya untuk umum. Selain keterbatasan kemampuan bahasa saya, proyek ini untuk mengajak komunitas yang ada di Indonesia. Untuk konsumsi internasional, sudah ada paket bernama Hydrostats yang dikembangkan oleh BYU-Hydroinformatics, reponya bisa dikunjungi [disini](https://github.com/BYU-hydroinformatics/Hydrostats)
 
 ### Proyek ini sebenarnya ditujukan untuk siapa?
 
-Terlepas namanya proyek ini, proyek ini bisa digunakan secara umum dalam pengolahan data dari excel hingga visualisasi. Proyek hidrokit dengan tema hidrologi dan python ditujukan untuk orang yang tertarik berkontribusi dalam kedua bidang tersebut. Proyek ini juga akan menggabungkan dua keahlian yaitu hidrologi dan informatika (atau sekarang sudah disebut sebagai hidroinformatika). 
+Terlepas nama proyek ini, proyek ini bisa digunakan secara umum dalam pengolahan data dari excel hingga visualisasi. Proyek hidrokit dengan tema hidrologi dan python ditujukan untuk orang yang tertarik berkontribusi dalam kedua bidang tersebut. Proyek ini juga akan menggabungkan dua keahlian yaitu hidrologi dan informatika (atau sekarang sudah disebut sebagai hidroinformatika). 
 
 ## Python
 
@@ -50,13 +55,15 @@ Jika Anda pernah mengembangkan script/program python dan bersedia untuk membagik
 
 ### Kenapa hanya bisa membaca dari excel dan tidak dari PDF?
 
-Saat ini membaca dari excel lebih mudah dibandingkan dari PDF. Membaca data pdf sebenarnya dimungkinkan (saya sudah pernah coba), akan tetapi dengan keragaman jenis-jenis pdf yang saya peroleh. Bagi yang ingin mencoba mengembangkan membaca data dari PDF, saya cukup berhasil menggunakan library `tabula-py` dan `camelot`. 
+Saat ini membaca dari excel lebih mudah dibandingkan dari PDF. Membaca data pdf sebenarnya dimungkinkan (saya sudah pernah coba), akan tetapi dengan keragaman jenis-jenis pdf yang saya peroleh membuat pengembangan untuk membaca dari PDF sulit. Bagi yang ingin mencoba mengembangkan membaca data dari PDF, saya cukup berhasil menggunakan library `tabula-py` dan `camelot`.  
 
 ## Hidrologi
 
 ### Kenapa belum ada analisis hidrologinya?
 
 Saya tidak memiliki pengalaman praktis dalam bidang sumberdaya air, sehingga saya belum tahu bagian/fungsi mana yang diprioritaskan. Dan ini kesempatan Anda, untuk memberikan ide Anda dan akan saya kembangkan nantinya dengan bantuan kontributor lainnya.
+
+Hal ini juga dikarenakan, saya yakin sudah banyak yang pernah mengembangkan metode atau analisis hidrologi dalam bentuk pemrograman, jika pembuatnya memberikan akses tersebut dan membukanya untuk publik, proyek ini tidak perlu mengulangi pengembangan yang sudah ada. 
 
 ### Apakah fungsi yang ada di proyek ini benar dan bisa dipakai?
 
