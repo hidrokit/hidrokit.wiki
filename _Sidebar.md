@@ -1,2 +1,2 @@
 Mulai dari sini:
-- [Tanya Jawab](Tanya-Jawab.md)
+- [Tanya Jawab](Tanya-Jawab)
