@@ -1,8 +1,8 @@
 # Pendahuluan
 
-Terima kasih sebelumnya dalam mempertimbangkan untuk berkontribusi di proyek Hidrokit. Hidrokit sangat memerlukan bantuan dari Anda. Anda dapat berkontribusi dalam bentuk apapun seperti ide, keahlian teknis, koreksi teori, diskusi, dan apapun yang menurut Anda bisa memajukan proyek ini. Saat ini, hidrokit masih ditahap ide, sehingga implementasi 
+Terima kasih sebelumnya dalam mempertimbangkan untuk berkontribusi di proyek Hidrokit. Hidrokit sangat memerlukan bantuan dari Anda. Anda dapat berkontribusi dalam bentuk apapun seperti ide, keahlian teknis, koreksi teori, diskusi, dan apapun yang menurut Anda bisa memajukan proyek ini. Saat ini, hidrokit masih ditahap ide, sehingga penggunaan praktis belum dimungkinkan.
 
-Sebelumnya, saya harap setiap orang dalam komunitas ini mengikuti [kode etik](CODE_OF_CONDUCT.md) yang berlaku. Mari buat lingkungan yang nyaman, bersahabat, dan kondusif dalam pengembangan proyek ini. Mari belajar bersama dari satu sama lain dalam membangun proyek ini. 
+Sebelumnya, saya harap setiap orang dalam komunitas ini mengikuti [kode etik](../blob/master/CODE_OF_CONDUCT.md) yang berlaku. Mari buat lingkungan yang nyaman, bersahabat, dan kondusif dalam pengembangan proyek ini. Mari belajar bersama dari satu sama lain dalam membangun proyek ini. 
 
 Saat ini Hidrokit berada di tahap awal sekali dan bisa dibilang hanya baru sebuah ide. Ini merupakan kesempatan Anda sebagai kontributor untuk ikut serta dalam pengembangan proyek ini. 
 
@@ -34,11 +34,11 @@ Saat ini bentuk kontribusi yang diharapkan adalah:
 
 # Aturan
 
-Segala komunikasi harus mengikuti [Kode Etik](CODE_OF_CONDUCT.md).
+Segala komunikasi harus mengikuti [Kode Etik](../blob/master/CODE_OF_CONDUCT.md).
 
 # Kontribusi Pertamamu
 
-Untuk memulai kontribusi pertama kamu bisa mengunjungi diskusi di issue berikut terkait pengembangan proyek ini.
+Untuk memulai kontribusi, kamu bisa mengunjungi diskusi di issue berikut terkait pengembangan proyek ini.
 - Terkait non-teknis dan umum (ide, saran, kritik) terkait pengembangan proyek Hidrokit, kunjungi [#2](https://github.com/taruma/hidrokit/issues/2)
 - Terkait teknis dalam bidang keahlian keairan/sumberdaya air, kunjungi [#3](https://github.com/taruma/hidrokit/issues/3)
 - Terkait teknis dalam bidang komputer dan/atau informatika, bisa mengunjungi isu [#4](https://github.com/taruma/hidrokit/issues/4)
@@ -49,6 +49,8 @@ Saat ini label yang tersedia dalam proyek ini antara lain:
 - Hidro: Isu mengenai hal sumberdaya air seperti teori yang digunakan, paper/jurnal referensi
 
 Label akan ditambahkan sesuai kebutuhan proyek.
+
+## Version Control: Git
 
 Karena proyek ini menggunakan Git sebagai version control yang ditampung di GitHub, kontributor diharapkan memahami cara kerja berkontribusi menggunakan Git/Github. Jika ini pertama kalinya Anda menggunakan Git/Github, Anda bisa mengikuti kursus/latihan yang disediakan oleh Github di [Github Lab Training](https://lab.github.com/courses).
 
@@ -70,8 +72,9 @@ Filosofi dibentuknya proyek ini untuk membangun komunitas hidroinformatika di In
 
 Dan kami harap Anda merupakan salah satu orang yang ikut serta dalam pengembangan proyek dan komunitas ini.
 
-Anda bisa tanya jawab yang saya buat seputar proyek ini di [tanyajawab](docs/tanyajawab.md)
+Anda bisa mengunjungi tanya jawab yang saya buat seputar proyek ini di [tanyajawab](Tanya-Jawab)
 
 # Komunitas Hidrokit
 
 Ayo bergabung di [gitter.im](https://gitter.im/hidrokit/community)
+[![Gitter chat](https://badges.gitter.im/hidrokit/gitter.png)](https://gitter.im/hidrokit/gitter)
