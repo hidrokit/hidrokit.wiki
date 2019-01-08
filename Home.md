@@ -6,4 +6,4 @@ Selamat datang di wiki hidrokit! Di wiki ini kamu bisa menemukan beberapa dokume
 - [Tentang Hidrokit](Hidrokit)
 - [Berkontribusi](Berkontribusi)
 - [Tanya Jawab](Tanya-Jawab)
-- [Modul Hidrokit]()
+- [Modul Hidrokit](module/tes)
