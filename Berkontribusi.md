@@ -94,12 +94,4 @@ Filosofi dibentuknya proyek ini untuk membangun komunitas hidroinformatika di In
 
 Dan kami harap Anda merupakan salah satu orang yang ikut serta dalam pengembangan proyek dan komunitas ini.
 
-<<<<<<< HEAD
-Anda bisa mengunjungi tanya jawab yang seputar proyek ini di halaman wiki [Tanya Jawab](Tanya-Jawab).
-=======
-Anda bisa mengunjungi tanya jawab yang saya buat seputar proyek ini di halaman wiki [Tanya Jawab](Tanya-Jawab-UMA)
-
-# Komunitas Hidrokit
-
-[![Gitter chat](https://badges.gitter.im/hidrokit/gitter.png)](https://gitter.im/hidrokit/gitter)
->>>>>>> master
+Anda bisa mengunjungi tanya jawab yang seputar proyek ini di halaman wiki [Tanya Jawab](Tanya-Jawab-UMA).
