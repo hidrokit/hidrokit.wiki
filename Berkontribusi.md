@@ -1,81 +1,99 @@
 # Pendahuluan
 
-Terima kasih sebelumnya dalam mempertimbangkan untuk berkontribusi di proyek Hidrokit. Hidrokit sangat memerlukan bantuan dari Anda. Anda dapat berkontribusi dalam bentuk apapun seperti ide, keahlian teknis, koreksi teori, diskusi, dan apapun yang menurut Anda bisa memajukan proyek ini. Saat ini, hidrokit masih ditahap ide, sehingga penggunaan praktis belum dimungkinkan.
+Terima kasih sebelumnya dalam mempertimbangkan untuk berkontribusi di proyek `hidrokit`. `hidrokit` sangat memerlukan bantuan dari Anda. Anda dapat berkontribusi dalam bentuk apapun seperti ide, keahlian teknis, koreksi teori, diskusi, dan apapun yang menurut Anda bisa memajukan proyek ini.
 
-Sebelumnya, saya harap setiap orang dalam komunitas ini mengikuti [kode etik](../blob/master/CODE_OF_CONDUCT.md) yang berlaku. Mari buat lingkungan yang nyaman, bersahabat, dan kondusif dalam pengembangan proyek ini. Mari belajar bersama dari satu sama lain dalam membangun proyek ini. 
+Sebelumnya, saya harap setiap orang dalam komunitas ini mengikuti [**Kode Etik**](../blob/master/CODE_OF_CONDUCT.md) yang berlaku. Mari buat lingkungan yang nyaman, bersahabat, dan kondusif dalam pengembangan proyek ini. Mari belajar bersama dari satu sama lain dalam membangun proyek ini. 
 
-Saat ini Hidrokit berada di tahap awal sekali dan bisa dibilang hanya baru sebuah ide. Ini merupakan kesempatan Anda sebagai kontributor untuk ikut serta dalam pengembangan proyek ini. 
+Ini merupakan kesempatan Anda sebagai kontributor untuk ikut serta dalam pengembangan proyek ini. 
 
-## Siapapun bisa berkontribusi
+# Siapapun bisa berkontribusi
 
-Perlu diingat kembali bahwa kontribusi Hidrokit tidak sepenuhnya harus dalam implementasi kode. Kontribusi dapat berupa menulis panduan, mengajukan ide, ikut berdiskusi, mengusulkan fitur baru, memperbaiki tata cara penulisan, memperbaiki kode yang sudah ada, dll. Untuk saat ini, dari awal tahun 2019, akan lebih fokus ke pembangunan ide hidrokit dan memperjelas roadmap proyek ini. Dan hal ini terbuka untuk siapapun dengan latar belakang apapun.
+Perlu diingat, kontribusi `hidrokit` tidak selalu berbentuk implementasi kode. Kontribusi dapat berupa menulis panduan, mengajukan ide, ikut berdiskusi, mengusulkan fitur baru, memperbaiki tata cara penulisan, memperbaiki kode yang sudah ada, dll. Untuk saat ini, dari awal tahun 2019, akan lebih fokus ke pembangunan ide `hidrokit` dan memperjelas roadmap proyek ini. Dan hal ini terbuka untuk siapapun dengan latar belakang apapun.
 
-Bagi yang memiliki latar belakang komputer dapat berkontribusi berupa mengusulkan tatacara pengembangan proyek ini, bagi yang memiliki latar belakang teknik sipil ataupun keairan/sumber daya air, bisa berkontribusi berupa mengusulkan ide untuk analisis hidrologi, dan bagi yang memiliki ketertarikan dalam komunitas bisa ikut serta memperbaiki panduan kontributor, triage, ataupun membangun komunikasi kondusif. Dan banyak bentuk kontribusi lainnya. Sekecil apapun, itu lebih baik daripada tidak sama sekali. :)
+Bagi yang memiliki wawasan pada bidang komputer dapat berkontribusi berupa mengusulkan tatacara pengembangan proyek ini dari sisi teknis kode, bagi yang memiliki wawasan hidrologi, bisa berkontribusi berupa pengusulan ide untuk analisis hidrologi, dan bagi yang memiliki ketertarikan dalam komunitas bisa ikut serta dalam bentuk perbaikan panduan, *triage*, ataupun membangun komunikasi kondusif. Sekecil apapun, itu lebih baik daripada tidak sama sekali. :)
 
-Anggap proyek ini sebagai latihan Anda dalam memulai kontribusi di proyek open source, membangun kepercayaan diri untuk komunikasi dan berbagi hasil karya Anda, mengasah komunikasi, dan membentuk komunitas yang memiliki tujuan yang sama meski dengan latar belakang yang bermacam-macam. 
+Anggap proyek ini sebagai latihan Anda dalam memulai kontribusi di proyek *open source*, membangun kepercayaan diri untuk komunikasi dan berbagi hasil karya Anda, mengasah komunikasi, dan membentuk komunitas yang memiliki tujuan yang sama meski dengan latar belakang yang bermacam-macam. 
 
-## Roadmap
+# Roadmap
 
-Dalam proyek Hidrokit ini akan dipisah menjadi tiga proses utama yaitu 
-- _data preparation_ : bagian persiapan mengubah data mentah jadi data siap olah (modul: `prepkit`)
-- _data processing_ : bagian utama dalam pemrosesan data dan implentasi teori
-- _data visualization_ : bagian menampilkan informasi yang diperoleh (modul: `viewkit`)
+Untuk memantau status pengembangan hidrokit, Anda bisa melihatnya pada [Papan Trello](https://trello.com/b/Ii8Z5BRm/hidrokit-project).
 
-Untuk lebih detail, kunjungi [halaman wikinya](Roadmap)
+# Struktur `hidrokit`
 
-## Bentuk kontribusi
+`hidrokit` terdiri dari beberapa modul yang memiliki fungsi masing-masing. Hal ini agar memudahkan dalam pengembangan terpisah lebih lanjut. Berikut module yang telah tersedia pada versi 0.1.2:
+- `.dlkit`: Membantu proses dalam persiapan pemodelan dalam _deep learning_ (dl). 
+- `.datakit`: Digunakan untuk mengeksplorasi dataset. 
+- `.prepkit`: Membaca berkas eksternal berupa excel dan mempersiapkan berkas untuk dapat diakses dalam Python. 
+- `.viewkit`: Menampilkan dataset dalam bentuk grafik atau tabel tertentu.
+- `.bmkgkit`: Mengolah data khusus untuk bmkgkit. 
+
+## Gambaran Besar `hidrokit`
+
+Rancangan gambaran besar dari `hidrokit` adalah mengembangkan _tool_ yang mampu membantu pada proses _data preparation_, _data analysis_, dan _data visualization_. Dalam mengembangkan fitur baru selalu menjawab tiga permasalahan tersebut. Berikut contohnya:
+
+- _data prepapration_ / persiapan data: `.dlkit`, `.datakit`, `.prepkit`, `.bmkgkit`.
+- _data analysis_ / analisis data: (belum ada)
+- _data visualization_ / visualisasi data: `.viewkit`.
+
+Untuk lebih detail, kunjungi halaman [Roadmap](Roadmap).
+
+# Bentuk Kontribusi
 
 Saat ini bentuk kontribusi yang diharapkan adalah:
 
-- Ide Roadmap proyek
-- Mengevaluasi dan memperbaiki dokumentasi (koreksi penulisan, memperjelas kalimat, menambah informasi)
-- Mengusulkan perbaikan dalam proses pengembangan proyek ini (workflow, versioning, packaging)
-- Memberikan ide dalam pengembangan proyek ini dan ikut serta dalam diskusinya
-- Mengembangkan kode implementasi dari teori yang digunakan
-- Mencoba kode yang sudah ada dan memeriksa kegunaannya
+1. Ide _Roadmap_ proyek.
+2. Mengevaluasi dan memperbaiki dokumentasi (koreksi penulisan, memperjelas kalimat, menambah informasi).
+3. Mengusulkan perbaikan dalam proses pengembangan proyek ini (workflow, versioning, packaging).
+4. Memberikan ide dalam pengembangan proyek ini dan ikut serta dalam diskusinya.
+5. Mengembangkan kode implementasi dari teori yang digunakan.
+6. Mencoba kode yang sudah ada dan memeriksa kegunaannya.
+
+Bentuk kontribusi yang tidak tertera pada daftar diatas bukan berarti tidak dibutuhkan, jika ada bentuk kontribusi selain yang disebutkan jangan ragu untuk membuat isu/diskusi. 
 
 # Aturan
 
-Segala komunikasi harus mengikuti [Kode Etik](../blob/master/CODE_OF_CONDUCT.md).
+Segala bentuk komunikasi harus mengikuti [Kode Etik](../blob/master/CODE_OF_CONDUCT.md).
 
 # Kontribusi Pertamamu
 
 Untuk memulai kontribusi, kamu bisa mengunjungi diskusi di issue berikut terkait pengembangan proyek ini.
-- Terkait non-teknis dan umum (ide, saran, kritik) terkait pengembangan proyek Hidrokit, kunjungi [#2](https://github.com/taruma/hidrokit/issues/2)
-- Terkait teknis dalam bidang keahlian keairan/sumberdaya air, kunjungi [#3](https://github.com/taruma/hidrokit/issues/3)
-- Terkait teknis dalam bidang komputer dan/atau informatika, bisa mengunjungi isu [#4](https://github.com/taruma/hidrokit/issues/4)
+
+- Terkait non-teknis dan umum (ide, saran, kritik) terkait pengembangan proyek hidrokit, kunjungi [**Isu #2**](https://github.com/taruma/hidrokit/issues/2).
+- Terkait teknis dalam bidang keahlian keairan/sumberdaya air, kunjungi [**Isu #3**](https://github.com/taruma/hidrokit/issues/3).
+- Terkait teknis dalam bidang komputer dan/atau informatika, bisa mengunjungi isu [**Isu #4**](https://github.com/taruma/hidrokit/issues/4).
 
 Saat ini label yang tersedia dalam proyek ini antara lain:
+
 - Idea: Isu mengenai diskusi ide
 - Python: Isu mengenai hal implementasi teori (Hidro) ke dalam bentuk Python, dapat berupa perbaikan kode (struktur maupun dokumentasi)
 - Hidro: Isu mengenai hal sumberdaya air seperti teori yang digunakan, paper/jurnal referensi
 
 Label akan ditambahkan sesuai kebutuhan proyek.
 
-## Version Control: Git
+# *Version Control*: Git
 
-Karena proyek ini menggunakan Git sebagai version control yang ditampung di GitHub, kontributor diharapkan memahami cara kerja berkontribusi menggunakan Git/Github. Jika ini pertama kalinya Anda menggunakan Git/Github, Anda bisa mengikuti kursus/latihan yang disediakan oleh Github di [Github Lab Training](https://lab.github.com/courses).
+Karena proyek ini menggunakan Git sebagai *version control* yang ditampung di GitHub, kontributor diharapkan memahami cara kerja berkontribusi menggunakan Git/Github. Jika ini pertama kalinya Anda menggunakan Git/Github, Anda bisa mengikuti kursus/latihan yang disediakan oleh Github di [Github Lab Training](https://lab.github.com/courses).
 
-Beberapa tutorial lainnya antara lain: http://makeapullrequest.com/ and http://www.firsttimersonly.com/
+Beberapa tutorial lainnya antara lain: [http://makeapullrequest.com/](http://makeapullrequest.com/) and [http://www.firsttimersonly.com/](http://www.firsttimersonly.com/)
 
 Jangan ragu untuk bertanya dan mendiskusikan jika mengalami kesulitan (baik pertanyaan terkait proyek, atau cara berkontribusi). 
 
-## Environment Python
+# Environment Python
 
 Jika anda tidak menggunakan distribusi python Anaconda, berikut library yang digunakan:
-- numpy, pandas, matplotlib, seaborn, xlrd, xlwt, openpyxl
-(paket ini harus ada untuk dapat menjalankan demo [Pos Hujan](https://nbviewer.jupyter.org/github/taruma/hidrokit/blob/master/notebook/demo_pos_hujan.ipynb)
+```
+- Python >= 3.6.8
+- Numpy >= 1.16.4
+- Pandas >= 0.24.2
+- Matplotlib >= 3.1.0
+```
 
 # Filosofi hidrokit
 
-Tujuan proyek hidrokit adalah mengembangkan alat yang sederhana untuk melakukan analisis hidrologi yang dimulai dari mengolah data mentah, melakukan perhitungan/analisis, hingga menampilkan hasil analisis. Hidrokit dapat digunakan sebagai alternatif menggunakan excel sebagai alat dalam analisis hidrologi. Hidrokit juga akan memudahkan integrasi dalam analisis hidrologi.
+Tujuan proyek `hidrokit` adalah mengembangkan alat yang sederhana untuk melakukan analisis hidrologi yang dimulai dari mengolah data mentah, melakukan perhitungan/analisis, hingga menampilkan hasil analisis. `hidrokit` dapat digunakan sebagai alternatif *Microsoft Excel* sebagai alat dalam analisis hidrologi. `hidrokit` juga akan memudahkan integrasi dalam analisis hidrologi.
 
-Filosofi dibentuknya proyek ini untuk membangun komunitas hidroinformatika di Indonesia. Dengan berkembangnya teknologi dan menumpuknya data yang dapat diolah, gabungan keahlian dalam sumber daya air dan informatika akan dibutuhkan dalam menghadapi permasalahan nyata pada di masa sekarang ataupun mendatang. Hidrokit ini juga merupakan salah satu bentuk pemanfaatan python untuk permasalahan sumber daya air. 
+Filosofi dibentuknya proyek ini untuk membangun komunitas hidroinformatika di Indonesia. Dengan berkembangnya teknologi dan menumpuknya data yang dapat diolah, gabungan keahlian dalam sumber daya air dan informatika akan dibutuhkan dalam menghadapi permasalahan nyata pada di masa sekarang ataupun mendatang. `hidrokit` ini juga merupakan salah satu bentuk pemanfaatan *python* untuk permasalahan sumber daya air. 
 
 Dan kami harap Anda merupakan salah satu orang yang ikut serta dalam pengembangan proyek dan komunitas ini.
 
-Anda bisa mengunjungi tanya jawab yang saya buat seputar proyek ini di halaman wiki [Tanya Jawab](Tanya-Jawab)
-
-# Komunitas Hidrokit
-
-[![Gitter chat](https://badges.gitter.im/hidrokit/gitter.png)](https://gitter.im/hidrokit/gitter)
+Anda bisa mengunjungi tanya jawab yang seputar proyek ini di halaman wiki [Tanya Jawab](Tanya-Jawab).
