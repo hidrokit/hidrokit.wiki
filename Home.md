@@ -4,15 +4,6 @@
 Selamat datang di wiki `hidrokit`! Di wiki ini kamu bisa menemukan beberapa dokumentasi terkait proyek ini seperti tanya jawab, sumber, dokumentasi, dll. 
 
 ## Memulai
-<<<<<<< HEAD
 
 - [Berkontribusi](Berkontribusi): Untuk memulai berkontribusi
 - [Tanya Jawab](Tanya-Jawab): Halaman tanya jawab yang dibuat oleh @taruma.
-=======
-- [Tentang Hidrokit](Hidrokit)
-- [Berkontribusi](Berkontribusi)
-- [Tanya Jawab](Tanya-Jawab)
-- [Modul Hidrokit](module/tes)
-
-tes
->>>>>>> master

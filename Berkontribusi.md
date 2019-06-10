@@ -35,8 +35,6 @@ Rancangan gambaran besar dari `hidrokit` adalah mengembangkan _tool_ yang mampu 
 - _data analysis_ / analisis data: (belum ada)
 - _data visualization_ / visualisasi data: `.viewkit`.
 
-Untuk lebih detail, kunjungi halaman [Roadmap](Roadmap).
-
 # Bentuk Kontribusi
 
 Saat ini bentuk kontribusi yang diharapkan adalah:
