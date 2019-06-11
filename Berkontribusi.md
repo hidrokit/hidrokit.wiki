@@ -2,7 +2,7 @@
 
 Terima kasih sebelumnya dalam mempertimbangkan untuk berkontribusi di proyek `hidrokit`. `hidrokit` sangat memerlukan bantuan dari Anda. Anda dapat berkontribusi dalam bentuk apapun seperti ide, keahlian teknis, koreksi teori, diskusi, dan apapun yang menurut Anda bisa memajukan proyek ini.
 
-Sebelumnya, saya harap setiap orang dalam komunitas ini mengikuti [**Kode Etik**](../blob/master/CODE_OF_CONDUCT.md) yang berlaku. Mari buat lingkungan yang nyaman, bersahabat, dan kondusif dalam pengembangan proyek ini. Mari belajar bersama dari satu sama lain dalam membangun proyek ini. 
+Sebelumnya, saya harap setiap individu dalam komunitas ini mengikuti [**Kode Etik**](../blob/master/CODE_OF_CONDUCT.md) yang berlaku. Mari buat lingkungan yang nyaman, bersahabat, dan kondusif dalam pengembangan proyek ini. Mari belajar bersama dari satu sama lain dalam membangun proyek ini. 
 
 Ini merupakan kesempatan Anda sebagai kontributor untuk ikut serta dalam pengembangan proyek ini. 
 
@@ -29,7 +29,7 @@ Untuk memantau status pengembangan hidrokit, Anda bisa melihatnya pada [Papan Tr
 
 ## Gambaran Besar `hidrokit`
 
-Rancangan gambaran besar dari `hidrokit` adalah mengembangkan _tool_ yang mampu membantu pada proses _data preparation_, _data analysis_, dan _data visualization_. Dalam mengembangkan fitur baru selalu menjawab tiga permasalahan tersebut. Berikut contohnya:
+Rancangan gambaran besar dari `hidrokit` adalah mengembangkan _tool_ yang mampu membantu pada proses _data preparation_, _data analysis_, dan _data visualization_. Dalam mengembangkan fitur baru selalu menjawab tiga permasalahan tersebut. Berikut contohnya (dari versi 0.1.2):
 
 - _data prepapration_ / persiapan data: `.dlkit`, `.datakit`, `.prepkit`, `.bmkgkit`.
 - _data analysis_ / analisis data: (belum ada)
@@ -43,7 +43,7 @@ Saat ini bentuk kontribusi yang diharapkan adalah:
 2. Mengevaluasi dan memperbaiki dokumentasi (koreksi penulisan, memperjelas kalimat, menambah informasi).
 3. Mengusulkan perbaikan dalam proses pengembangan proyek ini (workflow, versioning, packaging).
 4. Memberikan ide dalam pengembangan proyek ini dan ikut serta dalam diskusinya.
-5. Mengembangkan kode implementasi dari teori yang digunakan.
+5. Mengembangkan implementasi kode dari teori yang digunakan.
 6. Mencoba kode yang sudah ada dan memeriksa kegunaannya.
 
 Bentuk kontribusi yang tidak tertera pada daftar diatas bukan berarti tidak dibutuhkan, jika ada bentuk kontribusi selain yang disebutkan jangan ragu untuk membuat isu/diskusi. 
@@ -54,17 +54,17 @@ Segala bentuk komunikasi harus mengikuti [Kode Etik](../blob/master/CODE_OF_COND
 
 # Kontribusi Pertamamu
 
-Untuk memulai kontribusi, kamu bisa mengunjungi diskusi di issue berikut terkait pengembangan proyek ini.
+Untuk memulai kontribusi, kamu bisa mengunjungi diskusi di *issue* berikut terkait pengembangan proyek ini.
 
-- Terkait non-teknis dan umum (ide, saran, kritik) terkait pengembangan proyek hidrokit, kunjungi [**Isu #2**](https://github.com/taruma/hidrokit/issues/2).
-- Terkait teknis dalam bidang keahlian keairan/sumberdaya air, kunjungi [**Isu #3**](https://github.com/taruma/hidrokit/issues/3).
-- Terkait teknis dalam bidang komputer dan/atau informatika, bisa mengunjungi isu [**Isu #4**](https://github.com/taruma/hidrokit/issues/4).
+- Terkait non-teknis dan umum (ide, saran, kritik) terkait pengembangan proyek hidrokit, kunjungi [***issue #2***](https://github.com/taruma/hidrokit/issues/2).
+- Terkait teknis dalam bidang keahlian keairan/sumberdaya air, kunjungi [***issue #3***](https://github.com/taruma/hidrokit/issues/3).
+- Terkait teknis dalam bidang komputer dan/atau informatika, bisa mengunjungi isu [***issue #4***](https://github.com/taruma/hidrokit/issues/4).
 
 Saat ini label yang tersedia dalam proyek ini antara lain:
 
-- Idea: Isu mengenai diskusi ide
-- Python: Isu mengenai hal implementasi teori (Hidro) ke dalam bentuk Python, dapat berupa perbaikan kode (struktur maupun dokumentasi)
-- Hidro: Isu mengenai hal sumberdaya air seperti teori yang digunakan, paper/jurnal referensi
+- Idea: Isu mengenai diskusi ide.
+- Python: Isu mengenai hal implementasi teori (Hidro) ke dalam bentuk Python, dapat berupa perbaikan kode (struktur maupun dokumentasi).
+- Hidro: Isu mengenai hal sumberdaya air seperti teori yang digunakan, paper/jurnal referensi.
 
 Label akan ditambahkan sesuai kebutuhan proyek.
 
@@ -72,7 +72,7 @@ Label akan ditambahkan sesuai kebutuhan proyek.
 
 Karena proyek ini menggunakan Git sebagai *version control* yang ditampung di GitHub, kontributor diharapkan memahami cara kerja berkontribusi menggunakan Git/Github. Jika ini pertama kalinya Anda menggunakan Git/Github, Anda bisa mengikuti kursus/latihan yang disediakan oleh Github di [Github Lab Training](https://lab.github.com/courses).
 
-Beberapa tutorial lainnya antara lain: [http://makeapullrequest.com/](http://makeapullrequest.com/) and [http://www.firsttimersonly.com/](http://www.firsttimersonly.com/)
+Beberapa tutorial lainnya antara lain: [Make a Pull Request](http://makeapullrequest.com/) and [First Timer Only](http://www.firsttimersonly.com/)
 
 Jangan ragu untuk bertanya dan mendiskusikan jika mengalami kesulitan (baik pertanyaan terkait proyek, atau cara berkontribusi). 
 
