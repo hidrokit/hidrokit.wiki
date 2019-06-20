@@ -1,4 +1,4 @@
-![](logo/facebook_cover_photo_1.png)
+![](logo/hidrokit-800x200.jpg)
 
 Selamat datang di wiki `hidrokit`! Di wiki ini kamu bisa menemukan beberapa dokumentasi terkait proyek ini seperti tanya jawab, sumber, dokumentasi, dll. 
 
